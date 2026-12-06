@@ -33,7 +33,7 @@ h3 { font-size: 1.6rem; }
 /* Top bar */
 .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); box-shadow: 0 1px 12px rgba(0,0,0,.06); }
 .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
-.brand img { height: 54px; width: auto; }
+.brand img { width: 56px; height: 56px; object-fit: cover; object-position: 1% 50%; border-radius: 50%; }
 .menu { display: flex; gap: 1.8rem; align-items: center; }
 .menu a { text-decoration: none; color: var(--ink); font-weight: 600; font-size: .92rem; }
 .menu a:hover { color: var(--wood); }
