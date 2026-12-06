@@ -1,0 +1,14 @@
+# Redirections 301 des anciennes pages (conserve le référencement Google)
+/menuisier-ebeniste-creil-oise.php      /#atelier          301
+/meuble-sur-mesure-creil-oise.php       /#savoir-faire     301
+/restauration-meuble-creil-oise.php     /#savoir-faire     301
+/amenagement-interieur-creil-oise.php   /#savoir-faire     301
+/fabrication-meuble-creil-oise.php      /#realisations     301
+/fournisseurs-partenaires.php           /#partenaires      301
+/devis-meuble-bois-sur-mesure.php       /#contact          301
+/vente.php                              /                  301
+/menuiserie-ebeniste-creil-oise.php     /#contact          301
+/mentions.php                           /mentions-legales.html 301
+/sitemap.php                            /                  301
+/suppression-donnees.php                /mentions-legales.html 301
+/index.php                              /                  301
