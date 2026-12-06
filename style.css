@@ -135,3 +135,26 @@ h3 { font-size: 1.6rem; }
 .lightbox figure { margin: 0; text-align: center; }
 .lb-caption { color: #eee; margin-top: .6rem; font-size: .95rem; }
 .lightbox img { max-height: 82vh; }
+
+/* Section L'atelier */
+.atelier { position: relative; overflow: hidden; }
+.atelier::before { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 38%; background: var(--cream); }
+.atelier-grid { position: relative; display: grid; grid-template-columns: 1.15fr 1fr; gap: 5rem; align-items: center; }
+.atelier-text h2 { margin-bottom: .8em; }
+.atelier-lead { font-size: 1.08rem; color: var(--ink); padding-left: 1.2rem; border-left: 3px solid var(--wood); margin: 0 0 2.2rem; }
+.facts { list-style: none; margin: 0 0 2.2rem; padding: 0; border-top: 1px solid #e6dccd; }
+.facts li { display: grid; grid-template-columns: 130px 1fr; gap: 1.2rem; padding: 1rem 0; border-bottom: 1px solid #e6dccd; }
+.fact-label { font-size: .75rem; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--wood); padding-top: .2em; }
+.fact-text { color: var(--muted); }
+.link-arrow { font-weight: 600; text-decoration: none; color: var(--wood-dark); border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.link-arrow:hover { color: var(--wood); }
+.atelier-visual { position: relative; margin: 0; justify-self: center; width: min(440px, 100%); }
+.atelier-visual::before { content: ""; position: absolute; inset: -18px 18px 18px -18px; border: 1px solid var(--wood); border-radius: 50%; }
+.atelier-visual img { position: relative; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; box-shadow: 0 25px 50px rgba(60,40,20,.18); }
+.atelier-visual figcaption { position: absolute; bottom: 6%; right: -4%; background: var(--ink); color: #fff; font-family: "Cormorant Garamond", serif; font-size: 1.15rem; padding: .45em 1.1em; }
+@media (max-width: 860px) {
+  .atelier::before { display: none; }
+  .atelier-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .atelier-visual { width: min(320px, 85%); order: -1; }
+  .facts li { grid-template-columns: 1fr; gap: .2rem; }
+}
