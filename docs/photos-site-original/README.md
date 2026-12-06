@@ -7,11 +7,11 @@ Toutes les images de l'ancien site **www.lamanuf-e-bois.fr** (réalisé par Axom
 | Dossier | Contenu |
 |---|---|
 | `galerie/` | Les 59 photos de réalisations en taille d'origine (960 px), page « Photos » |
-| `galerie/miniatures/` | Les mêmes en petite taille, telles qu'affichées dans la grille |
+| `galerie/miniatures/` | Les mêmes en petite taille, telles qu'affichées dans la grille (les miniatures 59 et 60 n'existaient pas sur l'ancien serveur ; les grandes versions sont bien là) |
 | `site/` | Images des pages : logo, diaporama d'accueil (`slider/header/`), photos des pages Ébénisterie, Agencement, Présentation (`img-site/`), logos fournisseurs (`fournisseurs/`), icônes Instagram/Facebook, favicons |
 | `photos.json` | Catégorie et légende de chaque photo de la galerie (format lisible par un programme) |
 
-> ⚠️ Les mentions légales de l'ancien site citent « Adobe Stock » comme crédit photo. Certaines images de `site/` (diaporama d'accueil, `back1.jpg`, `contact.jpg`, `house.jpg`…) peuvent être des photos de banque d'images sous licence Axomedia : à vérifier avant de les réutiliser.
+> ⚠️ Les mentions légales de l'ancien site citent « Adobe Stock » comme crédit photo. Certaines images de `site/` (diaporama d'accueil, `contact.jpg`…) peuvent être des photos de banque d'images sous licence Axomedia : à vérifier avant de les réutiliser.
 
 ## Catalogue de la galerie
 
