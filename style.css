@@ -86,7 +86,9 @@ h3 { font-size: 1.6rem; }
 .contact-list li { display: flex; gap: .8rem; margin-bottom: .8rem; }
 .socials { display: flex; gap: 1.5rem; margin-bottom: 1.5rem; }
 .socials a { display: inline-flex; align-items: center; gap: .5rem; font-weight: 600; text-decoration: none; color: var(--wood-dark); }
-.socials a:hover { color: var(--wood); }
+.socials a.insta { color: #E1306C; }
+.socials a.fb { color: #1877F2; }
+.socials a:hover { opacity: .8; }
 .contact-phone { font-size: 1.35rem; font-weight: 700; text-decoration: none; color: var(--wood-dark) !important; white-space: nowrap; }
 .contact-list li { align-items: baseline; }
 .map { width: 100%; height: 300px; border: 0; border-radius: var(--radius); }
